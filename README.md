@@ -1,16 +1,25 @@
-## Hi there 👋
+### Hi there 👋, I'm Sirisha!
 
-<!--
-**emmadisirisha/emmadisirisha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 *B.Tech 3rd Year Student* | 💻 *Aspiring Software Developer*
 
-Here are some ideas to get you started:
+I am passionate about building practical software solutions, learning new technologies, and improving my problem-solving skills every day.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Skills
+- *Languages:* Python, C, Java, HTML, CSS, JavaScript
+- *Tools & Platforms:* Git, GitHub, VS Code, GitHub Copilot
+- *Areas of Interest:* Web Development, Artificial Intelligence, Data Structures & Algorithms
+
+---
+
+### 📌 Featured Projects
+- *[Student Expense Tracker](https://github.com)* – A Python CLI application to track daily student expenses using CSV storage.
+- *[AgriGuard-AI](https://github.com)* – AI-based agricultural assistant project.
+
+---
+
+### 🎯 Current Goals
+- Building end-to-end projects for my placement portfolio
+- Practicing Data Structures & Algorithms regularly
+- Contributing to open-source and collaborating with fellow developers
